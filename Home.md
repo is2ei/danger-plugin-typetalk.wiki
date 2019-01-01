@@ -3,4 +3,4 @@
 [julon/danger-plugin-slack](https://github.com/julon/danger-plugin-slack)  
 
 ## Note
-https://github.com/danger/danger-js/issues/675
+[Travis documentation suggests "Display [API token] in build log": seems insecure](https://github.com/danger/danger-js/issues/675)  
