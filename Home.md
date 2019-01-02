@@ -12,5 +12,6 @@
 [CircleCIでDangerを動かすためにOnly Build Pull Requestsの設定を調べてみた](https://blog.sshn.me/posts/circleci-only-build-pull-requests/)    
 
 ## Misc
+[CIによる機械的なコードレビューを可能にするDangerを使ってみた](https://qiita.com/toshiya/items/589834d9b09c0dbe4c56)  
 [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html)  
 [package.jsonの中身を理解する](https://qiita.com/dondoko-susumu/items/cf252bd6494412ed7847)  
