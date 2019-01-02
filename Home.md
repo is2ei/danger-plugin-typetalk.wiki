@@ -5,6 +5,7 @@
 ## Repositories
 [danger/danger-js](https://github.com/danger/danger-js)  
 [macklinu/danger-plugin-jira-issue](https://github.com/macklinu/danger-plugin-jira-issue)  
+[duck8823/danger-slack](https://github.com/duck8823/danger-slack)  
 [julon/danger-plugin-slack](https://github.com/julon/danger-plugin-slack)  
 
 ## Note
