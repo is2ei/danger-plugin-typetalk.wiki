@@ -11,4 +11,5 @@
 [CircleCIでDangerを動かすためにOnly Build Pull Requestsの設定を調べてみた](https://blog.sshn.me/posts/circleci-only-build-pull-requests/)    
 
 ## Misc
+[tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html)  
 [package.jsonの中身を理解する](https://qiita.com/dondoko-susumu/items/cf252bd6494412ed7847)  
