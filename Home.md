@@ -5,8 +5,8 @@
 ## Repositories
 [danger/danger-js](https://github.com/danger/danger-js)  
 [macklinu/danger-plugin-jira-issue](https://github.com/macklinu/danger-plugin-jira-issue)  
-[duck8823/danger-slack](https://github.com/duck8823/danger-slack)  
 [julon/danger-plugin-slack](https://github.com/julon/danger-plugin-slack)  
+[duck8823/danger-slack](https://github.com/duck8823/danger-slack)  
 
 ## Note
 [Travis documentation suggests "Display [API token] in build log": seems insecure](https://github.com/danger/danger-js/issues/675)  
