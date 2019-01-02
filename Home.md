@@ -1,5 +1,6 @@
 ## Official
-[Danger JS](https://danger.systems/js/)
+[Danger JS](https://danger.systems/js/)  
+[Getting Started with Danger JS](https://danger.systems/js/guides/getting_started.html)  
 
 ## Repositories
 [danger/danger-js](https://github.com/danger/danger-js)  
