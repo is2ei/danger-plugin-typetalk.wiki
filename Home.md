@@ -9,3 +9,6 @@
 ## Note
 [Travis documentation suggests "Display [API token] in build log": seems insecure](https://github.com/danger/danger-js/issues/675)  
 [CircleCIでDangerを動かすためにOnly Build Pull Requestsの設定を調べてみた](https://blog.sshn.me/posts/circleci-only-build-pull-requests/)    
+
+## Misc
+[package.jsonの中身を理解する](https://qiita.com/dondoko-susumu/items/cf252bd6494412ed7847)  
